@@ -50,7 +50,8 @@ $manifest.versionName = $Version
 $manifest.apkUrl = "https://github.com/wrixu/noon-quran/releases/download/v$Version/Noon-Quran-v$Version.apk"
 $manifest.sizeBytes = $apkSize
 $manifest.publishedAt = (Get-Date).ToUniversalTime().ToString("yyyy-MM-ddTHH:mm:ssZ")
-$manifest | ConvertTo-Json -Depth 5 | Set-Content $manifestPath -Encoding UTF8
+$jsonText = $manifest | ConvertTo-Json -Depth 5
+[System.IO.File]::WriteAllText($manifestPath, $jsonText + "`n", [System.Text.UTF8Encoding]::new($false))
 
 # Ensure gh CLI is authenticated
 if ((Invoke-NativeQuiet { & $ghExe auth status }) -ne 0) {
