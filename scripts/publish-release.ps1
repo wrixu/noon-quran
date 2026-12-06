@@ -1,4 +1,4 @@
-param(
+﻿param(
     [Parameter(Mandatory = $false)]
     [string]$Version = "1.2.0",
     [Parameter(Mandatory = $false)]
@@ -54,10 +54,12 @@ git commit -m "Release v$Version" 2>$null | Out-Null
 # Create public GitHub repository automatically on first publish
 & $ghExe repo view wrixu/noon-quran 2>$null | Out-Null
 if ($LASTEXITCODE -ne 0) {
-    & $ghExe repo create wrixu/noon-quran --public --source="$root" --remote=origin --push
-} else {
-    git push -u origin main
+    & $ghExe repo create wrixu/noon-quran --public --description "Noon (نون) - Holy Quran Audio Streaming App for Android"
+    if ($LASTEXITCODE -ne 0) { exit 1 }
 }
+
+git push -u origin main
+if ($LASTEXITCODE -ne 0) { exit 1 }
 
 $tag = "v$Version"
 & $ghExe release view $tag 2>$null | Out-Null
