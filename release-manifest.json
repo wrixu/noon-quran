@@ -1,9 +1,9 @@
 {
-    "versionName":  "1.2.0",
-    "versionCode":  3,
-    "apkUrl":  "https://github.com/wrixu/noon-quran/releases/download/v1.2.0/Noon-Quran-v1.2.0.apk",
-    "sizeBytes":  36509924,
-    "mandatory":  false,
-    "publishedAt":  "2026-12-06T18:56:30Z",
-    "releaseNotes":  "â€¢ Ø¥Ø·Ù„Ø§Ù‚ Ø§Ù„ØªØ­Ø¯ÙŠØ«Ø§Øª Ø§Ù„ØªÙ„Ù‚Ø§Ø¦ÙŠØ© Ø¯Ø§Ø®Ù„ Ø§Ù„ØªØ·Ø¨ÙŠÙ‚ Ø¹Ø¨Ø± GitHub Releases\nâ€¢ Ø¯Ø¹Ù… Ø§Ù„Ù€ 114 Ø³ÙˆØ±Ø© ÙƒØ§Ù…Ù„Ø© Ø¯ÙˆÙ† Ø¥Ù†ØªØ±Ù†Øª Ù…Ø¹ Ù…Ø²Ø§Ù…Ù†Ø© Ø§Ù„Ø¢ÙŠØ§Øª Ù„ÙƒÙ„ Ù‚Ø§Ø±Ø¦\nâ€¢ Ø­ÙØ¸ Ø§Ù„Ù…ÙØ¶Ù„Ø© ÙˆÙ…ÙˆØ¶Ø¹ Ø§Ù„Ø§Ø³ØªÙ…Ø§Ø¹ Ø¨Ø§Ù„Ø°Ø§ÙƒØ±Ø© Ø§Ù„Ø¯Ø§Ø¦Ù…Ø©"
+  "versionName": "1.2.0",
+  "versionCode": 3,
+  "apkUrl": "https://github.com/wrixu/noon-quran/releases/download/v1.2.0/Noon-Quran-v1.2.0.apk",
+  "sizeBytes": 36509924,
+  "mandatory": false,
+  "publishedAt": "2026-12-06T18:56:30Z",
+  "releaseNotes": "• إطلاق التحديثات التلقائية داخل التطبيق عبر GitHub Releases\n• دعم الـ 114 سورة كاملة دون إنترنت مع مزامنة الآيات لكل قارئ\n• حفظ المفضلة وموضع الاستماع بالذاكرة الدائمة"
 }

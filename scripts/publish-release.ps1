@@ -43,15 +43,17 @@ if (-not (Test-Path $apkPath)) {
 $apkSize = (Get-Item $apkPath).Length
 Write-Host "APK verified: $apkPath ($apkSize bytes)"
 
-# Update release-manifest.json metadata cleanly
+# Update release-manifest.json metadata cleanly (UTF-8 without BOM)
 $manifestPath = Join-Path $root "release-manifest.json"
-$manifest = Get-Content $manifestPath -Raw | ConvertFrom-Json
+$utf8NoBom = [System.Text.UTF8Encoding]::new($false)
+$manifestRaw = [System.IO.File]::ReadAllText($manifestPath, $utf8NoBom)
+$manifest = $manifestRaw | ConvertFrom-Json
 $manifest.versionName = $Version
 $manifest.apkUrl = "https://github.com/wrixu/noon-quran/releases/download/v$Version/Noon-Quran-v$Version.apk"
 $manifest.sizeBytes = $apkSize
 $manifest.publishedAt = (Get-Date).ToUniversalTime().ToString("yyyy-MM-ddTHH:mm:ssZ")
 $jsonText = $manifest | ConvertTo-Json -Depth 5
-[System.IO.File]::WriteAllText($manifestPath, $jsonText + "`n", [System.Text.UTF8Encoding]::new($false))
+[System.IO.File]::WriteAllText($manifestPath, $jsonText + "`n", $utf8NoBom)
 
 # Ensure gh CLI is authenticated
 if ((Invoke-NativeQuiet { & $ghExe auth status }) -ne 0) {
