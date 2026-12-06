@@ -1,0 +1,30 @@
+node_modules/
+.expo/
+.expo-shared/
+npm-debug.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+web-build/
+dist/
+
+# Android native build artifacts & secrets
+android/.gradle/
+android/app/build/
+android/build/
+android/app/noon-release.keystore
+android/keystore.properties
+android/local.properties
+
+# Packaged outputs / archives
+*.apk
+*.aab
+*.zip
+
+# Environment / IDE
+.env*.local
+.DS_Store
+Thumbs.db

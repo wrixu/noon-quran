@@ -1,0 +1,9 @@
+{
+  "versionName": "1.2.0",
+  "versionCode": 3,
+  "apkUrl": "https://github.com/wrixu/noon-quran/releases/download/v1.2.0/Noon-Quran-v1.2.0.apk",
+  "sizeBytes": 36509924,
+  "mandatory": false,
+  "publishedAt": "2026-12-06T00:00:00Z",
+  "releaseNotes": "• إطلاق التحديثات التلقائية داخل التطبيق عبر GitHub Releases\n• دعم الـ 114 سورة كاملة دون إنترنت مع مزامنة الآيات لكل قارئ\n• حفظ المفضلة وموضع الاستماع بالذاكرة الدائمة"
+}
